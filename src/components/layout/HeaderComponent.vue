@@ -33,11 +33,11 @@
 
       <!-- Middle -->
 
-      <div class="flex flex-col gap-5  md:flex-row justify-between items-center mt-4">
+      <div class="flex flex-col gap-5  md:flex-row justify-between items-center ">
         <div class="">
           <!-- <img src="../../../public/logo.png" class="object-contain w-20 h-auto bg-white"> -->
           <a href="" class="text-white font-semibold text-3xl flex items-center gap-2"><Icon icon="ic:sharp-store-mall-directory" class="text-green
-            -400 text-4xl"/> RYS Store</a>
+            -400 md:text-8xl lg:text-6xl"/> RYS Store</a>
         </div>
 
         <div
@@ -56,7 +56,7 @@
           </button>
         </div>
 
-        <div class="flex max-w-[50%] md:max-w-[15%] w-full items-center justify-around">
+        <div class="flex max-w-[50%] md:max-w-[20%] lg:max-w-[15%] w-full items-center justify-around">
           <LinkA text="Login" class="text-lg font-medium" href="" />
           <Separator />
           <LinkA text="Register" class="text-lg font-medium" href="" />

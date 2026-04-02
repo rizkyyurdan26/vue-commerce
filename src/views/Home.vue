@@ -1,9 +1,14 @@
 <template>
-    <Carousel/>
+  <div class="flex flex-col items-center justify-center gap-10">
+    <Carousel />
+    <FilterView/>
+    <CardView />
+    
+  </div>
 </template>
 
 <script setup>
-import Carousel from '../components/layout/Carousel.vue';
-
-
+import CardView from "../components/card/CardView.vue";
+import FilterView from "../components/filter/FilterView.vue";
+import Carousel from "../components/layout/Carousel.vue";
 </script>

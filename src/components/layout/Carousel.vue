@@ -18,18 +18,20 @@
       <!-- Right Button -->
       <button
         @click="nextImg"
-        class="absolute text-white text-3xl top-1/2 -translate-y-1/2 right-3 hover:bg-white/90 hover:text-gray-700 px-4 py-2 rounded-full font-bold"
+        class="absolute text-3xl top-1/2 -translate-y-1/2 right-3 hover:bg-white/50  p-2 rounded-full"
       >
-        >
+        <Icon icon="ic:round-chevron-right" class="text-white text-3xl hover:text-black"/>
       </button>
 
       <!-- Left Button -->
       <button
-        @click="prevImg"
-        class="absolute text-3xl left-3 -translate-y-1/2 top-1/2 text-white hover:bg-white/90 hover:text-gray-700 px-4 py-2 rounded-full font-bold"
+        @click="nextImg"
+        class="absolute text-3xl top-1/2 -translate-y-1/2 left-3 hover:bg-white/50  p-2 rounded-full"
       >
-        <
+        <Icon icon="ic:round-chevron-left" class="text-white text-3xl hover:text-black"/>
       </button>
+
+    
     </div>
   </section>
 </template>
@@ -39,6 +41,7 @@ import { onMounted, onUnmounted, ref } from "vue";
 import image1 from "../../assets/carousel-1.png";
 import image2 from "../../assets/carousel-2.png";
 import image3 from "../../assets/carousel-3.png";
+import { Icon } from "@iconify/vue";
 
 const images = [image1, image2, image3];
 const slides = [...images, images[0]]

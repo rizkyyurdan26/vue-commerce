@@ -1,5 +1,5 @@
 <template>
-    <footer id="footer" class="flex flex-col p-6 w-full justify-center border-t-2 border-gray-300 mt-20">
+    <footer id="footer" class="flex flex-col py-10 px-6 w-full justify-center border-t-1 border-gray-300 mt-20">
         <!-- Container -->
          <div class="flex flex-col md:flex-row max-w-[80%] w-full gap-5  justify-around mx-auto">
 
