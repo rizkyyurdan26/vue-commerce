@@ -1,6 +1,6 @@
 <template>
-  <div class="w-full overflow-x-auto">
-    <div class="flex md:gap-3 px-4 py-2 w-max mx-auto">
+  <div class="w-full overflow-x-auto md:max-w-[80%] border-b-1 border-gray-300">
+    <div class="flex md:gap-3 px-4 py-4 w-max mx-auto">
       <FilterComponent link="" icon="ic:sharp-shopping-bag" text="Flash Sale" iconClass="text-orange-600"/>
       <FilterComponent link="" icon="ic:outline-maps-home-work" text="Furniture" iconClass="text-green-600"/>
       <FilterComponent link="" icon="ic:outline-phonelink-setup" text="Credits and Data" iconClass="text-violet-800"/>

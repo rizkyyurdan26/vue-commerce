@@ -1,32 +1,29 @@
 <template>
-  <div class="max-w-[80%] w-full flex flex-col px-6 py-10">
-    <h1 class="flex w-full justify-center text-3xl font-bold mb-5
-    ">Top Products</h1>
-    <div class="grid grid-cols-4">
+  <div class="w-full md:max-w-[80%] px-2 mx-auto py-10">
+
+    <h1 class="text-3xl font-bold text-center mb-6">
+      Top Products
+    </h1>
+
+    <div class="flex gap-4 overflow-x-auto pb-2 lg:justify-left">
       <CardComponent
-        v-for="(prod, i) in dataProducts"
-        :key="prod"
+        v-for="prod in products"
+        :key="prod.id"
         :products="prod"
+        :to="`/product/${prod.id}`"
       />
     </div>
+
   </div>
 </template>
 
 <script setup>
-import { onMounted, ref } from "vue";
+import { onMounted } from "vue";
+import { useFetch } from "../../compossable/useFetch";
+import { getProduct } from "../../services/api";
 import CardComponent from "./CardComponent.vue";
 
-const dataProducts = ref([]);
-const limit = 10;
+const { data: products, loading, error, execute } = useFetch(getProduct);
 
-async function getProduct() {
-  const response = await fetch(
-    `https://freefakeapi.com/api/products?page=1&limit=4`,
-  );
-  const data = await response.json();
-  dataProducts.value = data.data;
-  console.log(dataProducts.value);
-}
-
-onMounted(getProduct);
+onMounted(execute);
 </script>
