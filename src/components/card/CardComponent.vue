@@ -4,7 +4,6 @@
       :to="to"
       class="flex flex-col p-3 gap-2 shadow rounded-lg bg-white hover:scale-105 transition"
     >
-      
       <span class="self-start px-2 py-1 text-xs rounded-full bg-black/10">
         {{ products.category }}
       </span>
@@ -27,7 +26,6 @@
         <p class="text-xs">Stock: {{ products.stock }}</p>
         <p class="text-xs">⭐ {{ products.rating }}</p>
       </div>
-
     </router-link>
   </div>
 </template>
@@ -41,4 +39,3 @@ defineProps({
   },
 });
 </script>
-
