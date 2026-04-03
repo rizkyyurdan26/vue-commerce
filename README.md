@@ -11,5 +11,5 @@ Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://
 3. vue router : npm install vue-router
 4. Font: google font embedd url
 5. pinia: npm install pinia
-6. API: https://freefakeapi.com/
+6. API: https://dummyjson.com
 7. ICON: npm install --save-dev @iconify/vue

@@ -1,23 +1,22 @@
 import { ref } from "vue";
 
-export function useFetch(url) {
-    const data = ref(null)
-    const loading = ref(false)
-    const error = ref(null)
+export function useFetch(fn) {
+  const data = ref(null);
+  const loading = ref(false);
+  const error = ref(null);
 
-    async function execute() {
-        loading.value = true
-        error.value = null
+  const execute = async (...args) => {
+    loading.value = true;
+    error.value = null;
 
-        try{
-            data.value = await url()
-
-        } catch(err){
-            error.value = err.message
-        } finally {
-            loading.value = false
-        }
+    try {
+      data.value = await fn(...args);
+    } catch (err) {
+      error.value = err.message;
+    } finally {
+      loading.value = false;
     }
+  };
 
-    return {data, loading, error, execute}
+  return { data, loading, error, execute };
 }
